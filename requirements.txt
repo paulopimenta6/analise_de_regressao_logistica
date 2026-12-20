@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels>=0.14
+matplotlib
